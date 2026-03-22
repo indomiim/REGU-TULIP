@@ -187,8 +187,8 @@ const About = () => {
           <div className="relative">
             <div className="aspect-square rounded-3xl overflow-hidden shadow-2xl">
               <img 
-                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" 
-                alt="Team working" 
+                src="https://i.pinimg.com/1200x/51/77/e5/5177e583e35d1257c7333163005fa477.jpg" 
+                alt="Visi Misi Image" 
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
               />
